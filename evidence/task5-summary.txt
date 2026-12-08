@@ -1,0 +1,10 @@
+Author: Tariq Hussain
+Gatekeeper chart: 3.16.3
+Allowed registries constraint: ENFORCED
+Required ownership labels: ENFORCED
+Public image admission: DENIED
+Missing owner label: DENIED
+Compliant deployment: ADMITTED
+Registry audit violations: 0
+Ownership audit violations: 0
+TASK 5 TECHNICAL VALIDATION: PASS

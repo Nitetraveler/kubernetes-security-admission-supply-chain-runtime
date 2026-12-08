@@ -1,0 +1,3 @@
+NAME                STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION   CONTAINER-RUNTIME
+lab-control-plane   Ready    control-plane   61m   v1.30.0   172.18.0.3    <none>        Debian GNU/Linux 12 (bookworm)   7.0.0-1014-aws   containerd://1.7.15
+lab-worker          Ready    <none>          61m   v1.30.0   172.18.0.2    <none>        Debian GNU/Linux 12 (bookworm)   7.0.0-1014-aws   containerd://1.7.15

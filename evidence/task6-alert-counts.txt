@@ -1,0 +1,3 @@
+      1 Network tool launched in shop namespace
+      3 Shell spawned in shop pod
+      2 Terminal shell in container

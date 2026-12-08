@@ -1,0 +1,4 @@
+*   Trying 10.96.74.13:8080...
+* Connection timed out after 5002 milliseconds
+* Closing connection
+command terminated with exit code 28

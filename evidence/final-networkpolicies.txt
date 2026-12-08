@@ -1,0 +1,7 @@
+NAMESPACE            NAME                      POD-SELECTOR          AGE
+app-isolation-test   default-deny-all          <none>                3m41s
+falco                responder-allow-falco     app=falco-responder   2m
+shop                 allow-client-egress-web   app=client            33m
+shop                 allow-client-to-web       app=web               33m
+shop                 allow-dns-egress          <none>                33m
+shop                 default-deny-all          <none>                33m

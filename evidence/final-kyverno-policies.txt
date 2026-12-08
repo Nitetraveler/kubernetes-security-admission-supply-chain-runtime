@@ -1,0 +1,4 @@
+NAME                           ADMISSION   BACKGROUND   VALIDATE ACTION   READY   AGE     MESSAGE
+generate-app-default-deny      true        true         Audit             True    3m47s   Ready
+shop-pod-hardening             true        true         Enforce           True    30m     Ready
+verify-shop-image-signatures   true        false        Enforce           True    30m     Ready

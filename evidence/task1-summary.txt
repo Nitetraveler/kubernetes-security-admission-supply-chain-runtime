@@ -1,0 +1,9 @@
+Author: Tariq Hussain
+CIS failures before: 11
+CIS failures after: 10
+Remediated control: 1.2.16
+API server profiling: disabled
+Bad pod score: -39
+Good pod score: 14
+Good pod critical findings: 0
+TASK 1 TECHNICAL VALIDATION: PASS

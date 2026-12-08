@@ -1,0 +1,9 @@
+Author: Tariq Hussain
+Signed SPDX attestation: REQUIRED
+Syft creator condition: ENFORCED
+Version 1.0 with SBOM: ADMITTED
+Version 1.1 signature: VALID
+Version 1.1 without SBOM: DENIED
+Signed client image: ADMITTED
+Existing application: HEALTHY
+CHALLENGE 1 TECHNICAL VALIDATION: PASS

@@ -1,0 +1,5 @@
+A1 privileged pod                      PSA
+A2 unsigned image                      Kyverno-verifyImages
+A3 public registry image               Gatekeeper
+A4 lateral movement to web             NetworkPolicy
+A5 shell in running pod                Falco-detected

@@ -1,0 +1,2 @@
+
+[{"critical":{"identity":{"docker-reference":"localhost:5001/tools/curl"},"image":{"docker-manifest-digest":"sha256:cbe461f2f26e573c5f4296c5f6c904011e3f1296dabf53e73b3f126d689c3463"},"type":"cosign container image signature"},"optional":null}]

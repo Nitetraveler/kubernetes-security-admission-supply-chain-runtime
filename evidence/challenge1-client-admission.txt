@@ -1,0 +1,1 @@
+kind-registry:5000/tools/curl:8.8.0@sha256:cbe461f2f26e573c5f4296c5f6c904011e3f1296dabf53e73b3f126d689c3463

@@ -1,0 +1,1 @@
+kind-registry:5000/shop/web:1.0@sha256:21444421fdf5ac6c526dd54bd809a9f68cc987dcd35767123a1e4c6e63675cca

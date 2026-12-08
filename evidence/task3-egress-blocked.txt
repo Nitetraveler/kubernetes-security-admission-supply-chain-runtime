@@ -1,0 +1,9 @@
+* Host example.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 104.20.23.154, 172.66.147.243
+*   Trying 104.20.23.154:443...
+* ipv4 connect timeout after 2491ms, move on!
+*   Trying 172.66.147.243:443...
+* Connection timed out after 5002 milliseconds
+* Closing connection
+command terminated with exit code 28

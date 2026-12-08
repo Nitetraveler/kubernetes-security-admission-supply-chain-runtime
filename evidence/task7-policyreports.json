@@ -1,0 +1,1107 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T19:01:25Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "0e1b1002-49f5-4a16-91c9-d8c091dcb4aa",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "client-7cf6ccf887",
+                        "uid": "0e1b1002-49f5-4a16-91c9-d8c091dcb4aa"
+                    }
+                ],
+                "resourceVersion": "9742",
+                "uid": "f7aca912-4b77-4fab-a438-55bf87eedfef"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "client-7cf6ccf887",
+                "namespace": "shop",
+                "uid": "0e1b1002-49f5-4a16-91c9-d8c091dcb4aa"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 3,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T19:01:05Z",
+                "generation": 2,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "10eb4491-4cc3-4e24-abc3-8c762f0ba6ae",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "web-6b4bb6c987-tcmf9",
+                        "uid": "10eb4491-4cc3-4e24-abc3-8c762f0ba6ae"
+                    }
+                ],
+                "resourceVersion": "9741",
+                "uid": "8466a8a9-b2b7-4e3e-ae89-579f0c818abe"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "validation rule 'require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "validation rule 'require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "image verified",
+                    "policy": "verify-shop-image-signatures",
+                    "result": "pass",
+                    "rule": "verify-cosign-signature",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756445
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "web-6b4bb6c987-tcmf9",
+                "namespace": "shop",
+                "uid": "10eb4491-4cc3-4e24-abc3-8c762f0ba6ae"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 4,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T19:00:16Z",
+                "generation": 2,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "3084c659-ce86-44d6-af90-0d9858b9c6ff",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "client-5c694bc98d",
+                        "uid": "3084c659-ce86-44d6-af90-0d9858b9c6ff"
+                    }
+                ],
+                "resourceVersion": "9761",
+                "uid": "a5a8865f-2145-4fea-8c03-e3c394ff2912"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756478
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756478
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756478
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "client-5c694bc98d",
+                "namespace": "shop",
+                "uid": "3084c659-ce86-44d6-af90-0d9858b9c6ff"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 3,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T19:01:05Z",
+                "generation": 2,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "611d71f4-671d-4a91-a712-808a3bca194a",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Pod",
+                        "name": "client-7cf6ccf887-qhsqk",
+                        "uid": "611d71f4-671d-4a91-a712-808a3bca194a"
+                    }
+                ],
+                "resourceVersion": "9745",
+                "uid": "a4860f8f-8618-42d4-9b2d-84d3ebbf8c55"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "validation rule 'require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "validation rule 'require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "image verified",
+                    "policy": "verify-shop-image-signatures",
+                    "result": "pass",
+                    "rule": "verify-cosign-signature",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756445
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "client-7cf6ccf887-qhsqk",
+                "namespace": "shop",
+                "uid": "611d71f4-671d-4a91-a712-808a3bca194a"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 4,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T18:41:19Z",
+                "generation": 2,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "93f5e621-89c5-4378-bb08-6f517d7b9daa",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "client-7c9465b7f7",
+                        "uid": "93f5e621-89c5-4378-bb08-6f517d7b9daa"
+                    }
+                ],
+                "resourceVersion": "9400",
+                "uid": "9fe80b43-b0bf-47d7-a6d1-17e4c16d327c"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756410
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756410
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756410
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "client-7c9465b7f7",
+                "namespace": "shop",
+                "uid": "93f5e621-89c5-4378-bb08-6f517d7b9daa"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 3,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T18:37:14Z",
+                "generation": 2,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "aabb2f51-0912-46e4-a1fb-c2c7d210c4e4",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "web-5755d798d",
+                        "uid": "aabb2f51-0912-46e4-a1fb-c2c7d210c4e4"
+                    }
+                ],
+                "resourceVersion": "4058",
+                "uid": "27d1d79d-0659-4039-91c9-790e8810519f"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796755053
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796755053
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796755053
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "web-5755d798d",
+                "namespace": "shop",
+                "uid": "aabb2f51-0912-46e4-a1fb-c2c7d210c4e4"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 3,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T18:37:14Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "abd84e96-238c-44c6-afbf-7d3bed5905b0",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "client-558f86f64",
+                        "uid": "abd84e96-238c-44c6-afbf-7d3bed5905b0"
+                    }
+                ],
+                "resourceVersion": "5134",
+                "uid": "840fa7a3-e9be-4c1b-bff1-4d19a832ad06"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796755272
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796755272
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796755272
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "client-558f86f64",
+                "namespace": "shop",
+                "uid": "abd84e96-238c-44c6-afbf-7d3bed5905b0"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 3,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T18:37:14Z",
+                "generation": 8,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "bfdd1419-dda4-41bc-b046-bfad6887b954",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "web",
+                        "uid": "bfdd1419-dda4-41bc-b046-bfad6887b954"
+                    }
+                ],
+                "resourceVersion": "9735",
+                "uid": "0c692c16-608b-4e0e-aeeb-3087d0af59d5"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "image verified",
+                    "policy": "verify-shop-image-signatures",
+                    "result": "pass",
+                    "rule": "autogen-verify-cosign-signature",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756445
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "web",
+                "namespace": "shop",
+                "uid": "bfdd1419-dda4-41bc-b046-bfad6887b954"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 4,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T18:37:14Z",
+                "generation": 3,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "c1e29001-d4ae-49cc-a833-ba43452ed4d4",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "web-7bdcfbdfb9",
+                        "uid": "c1e29001-d4ae-49cc-a833-ba43452ed4d4"
+                    }
+                ],
+                "resourceVersion": "5131",
+                "uid": "c14b8783-0b6c-419d-b00d-519f016f2dd5"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796755271
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796755271
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796755271
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "web-7bdcfbdfb9",
+                "namespace": "shop",
+                "uid": "c1e29001-d4ae-49cc-a833-ba43452ed4d4"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 3,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T19:00:16Z",
+                "generation": 2,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "c4eb7740-61e7-48af-a7de-8de1cfa23bcb",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "web-f58878db6",
+                        "uid": "c4eb7740-61e7-48af-a7de-8de1cfa23bcb"
+                    }
+                ],
+                "resourceVersion": "9762",
+                "uid": "ba1051bf-0e69-4d58-a8ac-1ff28fa71861"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756478
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756478
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756478
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "web-f58878db6",
+                "namespace": "shop",
+                "uid": "c4eb7740-61e7-48af-a7de-8de1cfa23bcb"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 3,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T18:41:19Z",
+                "generation": 2,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "c5fc9ffa-79bf-479d-991b-43b2a5a288a5",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "web-6b557cf4f",
+                        "uid": "c5fc9ffa-79bf-479d-991b-43b2a5a288a5"
+                    }
+                ],
+                "resourceVersion": "9403",
+                "uid": "4e612110-1d37-41a8-b782-6493b7c27008"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756410
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756410
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756410
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "web-6b557cf4f",
+                "namespace": "shop",
+                "uid": "c5fc9ffa-79bf-479d-991b-43b2a5a288a5"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 3,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T18:37:14Z",
+                "generation": 2,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "e55d8517-d644-4c89-91e1-4422f45722c6",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "client-c566f9cf",
+                        "uid": "e55d8517-d644-4c89-91e1-4422f45722c6"
+                    }
+                ],
+                "resourceVersion": "4054",
+                "uid": "f55a05bd-a906-4ff4-aa0a-6d198179780f"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796755053
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796755053
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796755053
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "client-c566f9cf",
+                "namespace": "shop",
+                "uid": "e55d8517-d644-4c89-91e1-4422f45722c6"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 3,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T19:01:25Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "ebec5692-af16-4710-ab98-32035dbad0e5",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "web-6b4bb6c987",
+                        "uid": "ebec5692-af16-4710-ab98-32035dbad0e5"
+                    }
+                ],
+                "resourceVersion": "9737",
+                "uid": "a2a162b0-5c81-48db-8dd5-b9d0f89af655"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "web-6b4bb6c987",
+                "namespace": "shop",
+                "uid": "ebec5692-af16-4710-ab98-32035dbad0e5"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 3,
+                "skip": 0,
+                "warn": 0
+            }
+        },
+        {
+            "apiVersion": "wgpolicyk8s.io/v1alpha2",
+            "kind": "PolicyReport",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T18:37:14Z",
+                "generation": 8,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "kyverno"
+                },
+                "name": "fd46f948-e5cc-419f-95ee-c3324bfd15fa",
+                "namespace": "shop",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "Deployment",
+                        "name": "client",
+                        "uid": "fd46f948-e5cc-419f-95ee-c3324bfd15fa"
+                    }
+                ],
+                "resourceVersion": "9739",
+                "uid": "c367244e-829a-4e01-ad9f-713f3ed4df72"
+            },
+            "results": [
+                {
+                    "message": "validation rule 'autogen-disallow-latest-tag' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-disallow-latest-tag",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-limits' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-limits",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "validation rule 'autogen-require-secure-container-context' passed.",
+                    "policy": "shop-pod-hardening",
+                    "result": "pass",
+                    "rule": "autogen-require-secure-container-context",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756475
+                    }
+                },
+                {
+                    "message": "image verified",
+                    "policy": "verify-shop-image-signatures",
+                    "result": "pass",
+                    "rule": "autogen-verify-cosign-signature",
+                    "scored": true,
+                    "source": "kyverno",
+                    "timestamp": {
+                        "nanos": 0,
+                        "seconds": 1796756445
+                    }
+                }
+            ],
+            "scope": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "client",
+                "namespace": "shop",
+                "uid": "fd46f948-e5cc-419f-95ee-c3324bfd15fa"
+            },
+            "summary": {
+                "error": 0,
+                "fail": 0,
+                "pass": 4,
+                "skip": 0,
+                "warn": 0
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

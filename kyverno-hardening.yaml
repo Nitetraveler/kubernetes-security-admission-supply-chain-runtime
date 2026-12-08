@@ -1,0 +1,52 @@
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: shop-pod-hardening
+  annotations:
+    policies.kyverno.io/title: Shop pod hardening baseline
+spec:
+  validationFailureAction: Enforce
+  background: true
+  rules:
+  - name: disallow-latest-tag
+    match:
+      any:
+      - resources:
+          kinds: ["Pod"]
+          namespaces: ["shop"]
+    validate:
+      message: "Images must use an explicit, non-latest tag or digest."
+      pattern:
+        spec:
+          containers:
+          - image: "!*:latest & *:*"
+  - name: require-secure-container-context
+    match:
+      any:
+      - resources:
+          kinds: ["Pod"]
+          namespaces: ["shop"]
+    validate:
+      message: "Containers must have read-only root filesystems and no privilege escalation."
+      pattern:
+        spec:
+          containers:
+          - securityContext:
+              readOnlyRootFilesystem: true
+              allowPrivilegeEscalation: false
+              =(privileged): false
+  - name: require-limits
+    match:
+      any:
+      - resources:
+          kinds: ["Pod"]
+          namespaces: ["shop"]
+    validate:
+      message: "CPU and memory limits are required."
+      pattern:
+        spec:
+          containers:
+          - resources:
+              limits:
+                memory: "?*"
+                cpu: "?*"

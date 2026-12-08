@@ -1,0 +1,4 @@
+NAME                                             READY   STATUS    RESTARTS   AGE   IP                NODE         NOMINATED NODE   READINESS GATES
+kyverno-admission-controller-788db5c4b5-zfk4j    1/1     Running   0          21s   192.168.120.138   lab-worker   <none>           <none>
+kyverno-background-controller-5d56f9966f-rpzls   1/1     Running   0          21s   192.168.120.139   lab-worker   <none>           <none>
+kyverno-reports-controller-784cbc98fd-j8qf5      1/1     Running   0          21s   192.168.120.140   lab-worker   <none>           <none>

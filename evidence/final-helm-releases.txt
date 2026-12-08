@@ -1,0 +1,4 @@
+NAME      	NAMESPACE        	REVISION	UPDATED                                	STATUS  	CHART            	APP VERSION
+falco     	falco            	4       	2026-12-08 19:05:29.485724304 +0000 UTC	deployed	falco-9.2.1      	0.45.1     
+gatekeeper	gatekeeper-system	1       	2026-12-08 18:42:12.138118978 +0000 UTC	deployed	gatekeeper-3.16.3	v3.16.3    
+kyverno   	kyverno          	1       	2026-12-08 18:36:28.798798391 +0000 UTC	deployed	kyverno-3.2.6    	v1.12.5    

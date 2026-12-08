@@ -1,0 +1,216 @@
+{
+    "apiVersion": "kyverno.io/v1",
+    "kind": "ClusterPolicy",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"kyverno.io/v1\",\"kind\":\"ClusterPolicy\",\"metadata\":{\"annotations\":{},\"name\":\"verify-shop-image-signatures\"},\"spec\":{\"background\":false,\"rules\":[{\"match\":{\"any\":[{\"resources\":{\"kinds\":[\"Pod\"],\"namespaces\":[\"shop\"]}}]},\"name\":\"verify-cosign-signature\",\"verifyImages\":[{\"attestors\":[{\"entries\":[{\"keys\":{\"ctlog\":{\"ignoreSCT\":true},\"publicKeys\":\"-----BEGIN PUBLIC KEY-----\\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAELtlGepwyChfRbqISQ8X8VaidsBVg\\nylTevOCN3A9CzQSjKXyM8gv4kfi8aA2LHrg9/9hoqdoj5zmcGpOrMlm9ow==\\n-----END PUBLIC KEY-----\",\"rekor\":{\"ignoreTlog\":true}}}]}],\"imageReferences\":[\"kind-registry:5000/*\"],\"mutateDigest\":true,\"required\":true,\"verifyDigest\":true}]}],\"validationFailureAction\":\"Enforce\",\"webhookTimeoutSeconds\":30}}\n"
+        },
+        "creationTimestamp": "2026-12-08T18:37:03Z",
+        "generation": 1,
+        "name": "verify-shop-image-signatures",
+        "resourceVersion": "3895",
+        "uid": "757c00c4-545c-408b-95e2-eed47b99dfc3"
+    },
+    "spec": {
+        "admission": true,
+        "background": false,
+        "rules": [
+            {
+                "match": {
+                    "any": [
+                        {
+                            "resources": {
+                                "kinds": [
+                                    "Pod"
+                                ],
+                                "namespaces": [
+                                    "shop"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                "name": "verify-cosign-signature",
+                "skipBackgroundRequests": true,
+                "verifyImages": [
+                    {
+                        "attestors": [
+                            {
+                                "entries": [
+                                    {
+                                        "keys": {
+                                            "ctlog": {
+                                                "ignoreSCT": true
+                                            },
+                                            "publicKeys": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAELtlGepwyChfRbqISQ8X8VaidsBVg\nylTevOCN3A9CzQSjKXyM8gv4kfi8aA2LHrg9/9hoqdoj5zmcGpOrMlm9ow==\n-----END PUBLIC KEY-----",
+                                            "rekor": {
+                                                "ignoreTlog": true
+                                            },
+                                            "signatureAlgorithm": "sha256"
+                                        }
+                                    }
+                                ]
+                            }
+                        ],
+                        "imageReferences": [
+                            "kind-registry:5000/*"
+                        ],
+                        "mutateDigest": true,
+                        "required": true,
+                        "useCache": true,
+                        "verifyDigest": true
+                    }
+                ]
+            }
+        ],
+        "validationFailureAction": "Enforce",
+        "webhookTimeoutSeconds": 30
+    },
+    "status": {
+        "autogen": {
+            "rules": [
+                {
+                    "exclude": {
+                        "resources": {}
+                    },
+                    "generate": {
+                        "clone": {},
+                        "cloneList": {}
+                    },
+                    "match": {
+                        "any": [
+                            {
+                                "resources": {
+                                    "kinds": [
+                                        "DaemonSet",
+                                        "Deployment",
+                                        "Job",
+                                        "ReplicaSet",
+                                        "ReplicationController",
+                                        "StatefulSet"
+                                    ],
+                                    "namespaces": [
+                                        "shop"
+                                    ]
+                                }
+                            }
+                        ],
+                        "resources": {}
+                    },
+                    "mutate": {},
+                    "name": "autogen-verify-cosign-signature",
+                    "skipBackgroundRequests": true,
+                    "validate": {},
+                    "verifyImages": [
+                        {
+                            "attestors": [
+                                {
+                                    "entries": [
+                                        {
+                                            "keys": {
+                                                "ctlog": {
+                                                    "ignoreSCT": true
+                                                },
+                                                "publicKeys": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAELtlGepwyChfRbqISQ8X8VaidsBVg\nylTevOCN3A9CzQSjKXyM8gv4kfi8aA2LHrg9/9hoqdoj5zmcGpOrMlm9ow==\n-----END PUBLIC KEY-----",
+                                                "rekor": {
+                                                    "ignoreTlog": true,
+                                                    "url": ""
+                                                },
+                                                "signatureAlgorithm": "sha256"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ],
+                            "imageReferences": [
+                                "kind-registry:5000/*"
+                            ],
+                            "mutateDigest": true,
+                            "required": true,
+                            "useCache": true,
+                            "verifyDigest": true
+                        }
+                    ]
+                },
+                {
+                    "exclude": {
+                        "resources": {}
+                    },
+                    "generate": {
+                        "clone": {},
+                        "cloneList": {}
+                    },
+                    "match": {
+                        "any": [
+                            {
+                                "resources": {
+                                    "kinds": [
+                                        "CronJob"
+                                    ],
+                                    "namespaces": [
+                                        "shop"
+                                    ]
+                                }
+                            }
+                        ],
+                        "resources": {}
+                    },
+                    "mutate": {},
+                    "name": "autogen-cronjob-verify-cosign-signature",
+                    "skipBackgroundRequests": true,
+                    "validate": {},
+                    "verifyImages": [
+                        {
+                            "attestors": [
+                                {
+                                    "entries": [
+                                        {
+                                            "keys": {
+                                                "ctlog": {
+                                                    "ignoreSCT": true
+                                                },
+                                                "publicKeys": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAELtlGepwyChfRbqISQ8X8VaidsBVg\nylTevOCN3A9CzQSjKXyM8gv4kfi8aA2LHrg9/9hoqdoj5zmcGpOrMlm9ow==\n-----END PUBLIC KEY-----",
+                                                "rekor": {
+                                                    "ignoreTlog": true,
+                                                    "url": ""
+                                                },
+                                                "signatureAlgorithm": "sha256"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ],
+                            "imageReferences": [
+                                "kind-registry:5000/*"
+                            ],
+                            "mutateDigest": true,
+                            "required": true,
+                            "useCache": true,
+                            "verifyDigest": true
+                        }
+                    ]
+                }
+            ]
+        },
+        "conditions": [
+            {
+                "lastTransitionTime": "2026-12-08T18:37:03Z",
+                "message": "Ready",
+                "reason": "Succeeded",
+                "status": "True",
+                "type": "Ready"
+            }
+        ],
+        "ready": true,
+        "rulecount": {
+            "generate": 0,
+            "mutate": 0,
+            "validate": 0,
+            "verifyimages": 1
+        },
+        "validatingadmissionpolicy": {
+            "generated": false,
+            "message": ""
+        }
+    }
+}

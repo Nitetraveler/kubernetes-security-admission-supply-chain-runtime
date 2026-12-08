@@ -1,0 +1,64 @@
+{
+    "apiVersion": "constraints.gatekeeper.sh/v1beta1",
+    "kind": "K8sAllowedRepos",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"constraints.gatekeeper.sh/v1beta1\",\"kind\":\"K8sAllowedRepos\",\"metadata\":{\"annotations\":{},\"name\":\"allowed-repos-shop\"},\"spec\":{\"enforcementAction\":\"deny\",\"match\":{\"kinds\":[{\"apiGroups\":[\"\"],\"kinds\":[\"Pod\"]}],\"namespaces\":[\"shop\"]},\"parameters\":{\"repos\":[\"kind-registry:5000/\"]}}}\n"
+        },
+        "creationTimestamp": "2026-12-08T18:43:14Z",
+        "generation": 1,
+        "name": "allowed-repos-shop",
+        "resourceVersion": "5823",
+        "uid": "e1cda5f7-7ff8-48b7-99f0-ffe09d626346"
+    },
+    "spec": {
+        "enforcementAction": "deny",
+        "match": {
+            "kinds": [
+                {
+                    "apiGroups": [
+                        ""
+                    ],
+                    "kinds": [
+                        "Pod"
+                    ]
+                }
+            ],
+            "namespaces": [
+                "shop"
+            ]
+        },
+        "parameters": {
+            "repos": [
+                "kind-registry:5000/"
+            ]
+        }
+    },
+    "status": {
+        "auditTimestamp": "2026-12-08T18:43:24Z",
+        "byPod": [
+            {
+                "constraintUID": "e1cda5f7-7ff8-48b7-99f0-ffe09d626346",
+                "enforced": true,
+                "id": "gatekeeper-audit-7df7ddc89d-59mxs",
+                "observedGeneration": 1,
+                "operations": [
+                    "audit",
+                    "mutation-status",
+                    "status"
+                ]
+            },
+            {
+                "constraintUID": "e1cda5f7-7ff8-48b7-99f0-ffe09d626346",
+                "enforced": true,
+                "id": "gatekeeper-controller-manager-54657846d8-zt2rq",
+                "observedGeneration": 1,
+                "operations": [
+                    "mutation-webhook",
+                    "webhook"
+                ]
+            }
+        ],
+        "totalViolations": 0
+    }
+}

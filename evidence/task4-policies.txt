@@ -1,0 +1,3 @@
+NAME                           ADMISSION   BACKGROUND   VALIDATE ACTION   READY   AGE   MESSAGE
+shop-pod-hardening             true        true         Enforce           True    1s    Ready
+verify-shop-image-signatures   true        false        Enforce           True    1s    Ready

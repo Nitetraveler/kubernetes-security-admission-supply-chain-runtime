@@ -1,0 +1,12 @@
+
+'openpolicyagent/gatekeeper-crds:v3.16.3'
+bitnami/kubectl:1.28.5
+busybox:1.35
+curlimages/curl:7.83.1
+ghcr.io/kyverno/background-controller:v1.12.5
+ghcr.io/kyverno/kyverno-cli:v1.12.5
+ghcr.io/kyverno/kyverno:v1.12.5
+ghcr.io/kyverno/kyvernopre:v1.12.5
+ghcr.io/kyverno/reports-controller:v1.12.5
+openpolicyagent/gatekeeper-crds:v3.16.3
+openpolicyagent/gatekeeper:v3.16.3

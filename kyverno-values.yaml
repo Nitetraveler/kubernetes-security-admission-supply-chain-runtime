@@ -1,0 +1,14 @@
+global:
+  nodeSelector:
+    kubernetes.io/hostname: lab-worker
+admissionController:
+  replicas: 1
+  container:
+    extraArgs:
+      allowInsecureRegistry: true
+backgroundController:
+  replicas: 1
+reportsController:
+  replicas: 1
+cleanupController:
+  enabled: false

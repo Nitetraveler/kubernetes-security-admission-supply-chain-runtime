@@ -1,0 +1,13 @@
+NAMESPACE            NAME                                        READY   STATUS    RESTARTS   AGE    IP                NODE                NOMINATED NODE   READINESS GATES
+kube-system          calico-kube-controllers-564985c589-fr4r2    1/1     Running   0          29s    192.168.120.131   lab-worker          <none>           <none>
+kube-system          calico-node-2wtjg                           1/1     Running   0          29s    172.18.0.3        lab-control-plane   <none>           <none>
+kube-system          calico-node-rp68n                           1/1     Running   0          29s    172.18.0.2        lab-worker          <none>           <none>
+kube-system          coredns-7db6d8ff4d-p82vl                    1/1     Running   0          107s   192.168.120.129   lab-worker          <none>           <none>
+kube-system          coredns-7db6d8ff4d-rkfpb                    1/1     Running   0          107s   192.168.120.130   lab-worker          <none>           <none>
+kube-system          etcd-lab-control-plane                      1/1     Running   0          2m4s   172.18.0.3        lab-control-plane   <none>           <none>
+kube-system          kube-apiserver-lab-control-plane            1/1     Running   0          2m3s   172.18.0.3        lab-control-plane   <none>           <none>
+kube-system          kube-controller-manager-lab-control-plane   1/1     Running   0          2m3s   172.18.0.3        lab-control-plane   <none>           <none>
+kube-system          kube-proxy-tdcvc                            1/1     Running   0          104s   172.18.0.2        lab-worker          <none>           <none>
+kube-system          kube-proxy-vpdqg                            1/1     Running   0          107s   172.18.0.3        lab-control-plane   <none>           <none>
+kube-system          kube-scheduler-lab-control-plane            1/1     Running   0          2m5s   172.18.0.3        lab-control-plane   <none>           <none>
+local-path-storage   local-path-provisioner-988d74bc-rjkmd       1/1     Running   0          107s   192.168.120.132   lab-worker          <none>           <none>

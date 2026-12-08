@@ -1,0 +1,179 @@
+{
+    "apiVersion": "v1",
+    "kind": "Pod",
+    "metadata": {
+        "annotations": {
+            "cni.projectcalico.org/containerID": "24cc375ffee7aa09a4bd92ab7df59081317362d8e23eccbbd0b2e07db63a5667",
+            "cni.projectcalico.org/podIP": "192.168.120.160/32",
+            "cni.projectcalico.org/podIPs": "192.168.120.160/32",
+            "kubectl.kubernetes.io/restartedAt": "2026-12-08T19:00:45Z",
+            "kyverno.io/verify-images": "{\"kind-registry:5000/shop/web@sha256:21444421fdf5ac6c526dd54bd809a9f68cc987dcd35767123a1e4c6e63675cca\":\"pass\"}"
+        },
+        "creationTimestamp": "2026-12-08T19:00:45Z",
+        "generateName": "web-6b4bb6c987-",
+        "labels": {
+            "app": "web",
+            "pod-template-hash": "6b4bb6c987"
+        },
+        "name": "web-6b4bb6c987-tcmf9",
+        "namespace": "shop",
+        "ownerReferences": [
+            {
+                "apiVersion": "apps/v1",
+                "blockOwnerDeletion": true,
+                "controller": true,
+                "kind": "ReplicaSet",
+                "name": "web-6b4bb6c987",
+                "uid": "ebec5692-af16-4710-ab98-32035dbad0e5"
+            }
+        ],
+        "resourceVersion": "9534",
+        "uid": "10eb4491-4cc3-4e24-abc3-8c762f0ba6ae"
+    },
+    "spec": {
+        "automountServiceAccountToken": false,
+        "containers": [
+            {
+                "image": "kind-registry:5000/shop/web:1.0@sha256:21444421fdf5ac6c526dd54bd809a9f68cc987dcd35767123a1e4c6e63675cca",
+                "imagePullPolicy": "IfNotPresent",
+                "name": "web",
+                "ports": [
+                    {
+                        "containerPort": 8080,
+                        "protocol": "TCP"
+                    }
+                ],
+                "resources": {
+                    "limits": {
+                        "cpu": "200m",
+                        "memory": "128Mi"
+                    },
+                    "requests": {
+                        "cpu": "50m",
+                        "memory": "32Mi"
+                    }
+                },
+                "securityContext": {
+                    "allowPrivilegeEscalation": false,
+                    "capabilities": {
+                        "drop": [
+                            "ALL"
+                        ]
+                    },
+                    "readOnlyRootFilesystem": true
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                    {
+                        "mountPath": "/tmp",
+                        "name": "tmp"
+                    }
+                ]
+            }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "enableServiceLinks": true,
+        "nodeName": "lab-worker",
+        "preemptionPolicy": "PreemptLowerPriority",
+        "priority": 0,
+        "restartPolicy": "Always",
+        "schedulerName": "default-scheduler",
+        "securityContext": {
+            "runAsNonRoot": true,
+            "runAsUser": 101,
+            "seccompProfile": {
+                "type": "RuntimeDefault"
+            }
+        },
+        "serviceAccount": "web-sa",
+        "serviceAccountName": "web-sa",
+        "terminationGracePeriodSeconds": 30,
+        "tolerations": [
+            {
+                "effect": "NoExecute",
+                "key": "node.kubernetes.io/not-ready",
+                "operator": "Exists",
+                "tolerationSeconds": 300
+            },
+            {
+                "effect": "NoExecute",
+                "key": "node.kubernetes.io/unreachable",
+                "operator": "Exists",
+                "tolerationSeconds": 300
+            }
+        ],
+        "volumes": [
+            {
+                "emptyDir": {},
+                "name": "tmp"
+            }
+        ]
+    },
+    "status": {
+        "conditions": [
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-08T19:00:48Z",
+                "status": "True",
+                "type": "PodReadyToStartContainers"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-08T19:00:45Z",
+                "status": "True",
+                "type": "Initialized"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-08T19:00:48Z",
+                "status": "True",
+                "type": "Ready"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-08T19:00:48Z",
+                "status": "True",
+                "type": "ContainersReady"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-08T19:00:45Z",
+                "status": "True",
+                "type": "PodScheduled"
+            }
+        ],
+        "containerStatuses": [
+            {
+                "containerID": "containerd://81d7211a1326fe2dbb97552fe7bd88cabbe959fbd22171a97a64dde36cc07dff",
+                "image": "kind-registry:5000/shop/web:1.0",
+                "imageID": "kind-registry:5000/shop/web@sha256:21444421fdf5ac6c526dd54bd809a9f68cc987dcd35767123a1e4c6e63675cca",
+                "lastState": {},
+                "name": "web",
+                "ready": true,
+                "restartCount": 0,
+                "started": true,
+                "state": {
+                    "running": {
+                        "startedAt": "2026-12-08T19:00:47Z"
+                    }
+                }
+            }
+        ],
+        "hostIP": "172.18.0.2",
+        "hostIPs": [
+            {
+                "ip": "172.18.0.2"
+            }
+        ],
+        "phase": "Running",
+        "podIP": "192.168.120.160",
+        "podIPs": [
+            {
+                "ip": "192.168.120.160"
+            }
+        ],
+        "qosClass": "Burstable",
+        "startTime": "2026-12-08T19:00:45Z"
+    }
+}

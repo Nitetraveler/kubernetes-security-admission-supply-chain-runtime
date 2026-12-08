@@ -1,0 +1,32 @@
+kind v0.23.0 go1.21.10 linux/amd64
+Client Version: v1.30.2
+Kustomize Version: v5.0.4-0.20230601165947-6ce0bf390ce3
+v3.15.2+g1a500d5
+Version: 0.69.3
+Application: syft
+Version:    1.9.0
+BuildDate:  2024-07-11T17:32:46Z
+GitCommit:  4e09908ba124dca7e6f1f6e7dc4f4663fae658ca
+GitDescription: v1.9.0
+Platform:   linux/amd64
+GoVersion:  go1.22.5
+Compiler:   gc
+  ______   ______        _______. __    _______ .__   __.
+ /      | /  __  \      /       ||  |  /  _____||  \ |  |
+|  ,----'|  |  |  |    |   (----`|  | |  |  __  |   \|  |
+|  |     |  |  |  |     \   \    |  | |  | |_ | |  . `  |
+|  `----.|  `--'  | .----)   |   |  | |  |__| | |  |\   |
+ \______| \______/  |_______/    |__|  \______| |__| \__|
+cosign: A tool for Container Signing, Verification and Storage in an OCI registry.
+
+GitVersion:    v2.2.4
+GitCommit:     fb651b4ddd8176bd81756fca2d988dd8611f514d
+GitTreeState:  clean
+BuildDate:     2024-04-10T21:57:27Z
+GoVersion:     go1.21.8
+Compiler:      gc
+Platform:      linux/amd64
+
+version 2.14.0
+git commit edd68f6ffde5651c1c1460a8b6d83c7f62e4f5aa
+build date 2023-11-21T15:48:03Z

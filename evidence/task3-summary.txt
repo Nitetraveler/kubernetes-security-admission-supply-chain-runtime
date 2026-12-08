@@ -1,0 +1,10 @@
+Author: Tariq Hussain
+PSA restricted: ENFORCED
+NetworkPolicies: 4
+Intruder before policies: HTTP 200
+Authorized client after policies: HTTP 200
+Intruder after policies: BLOCKED
+External egress connection: TIMED OUT
+Calico ingress policy references: 8
+Registry proxy issue: REMEDIATED
+TASK 3 TECHNICAL VALIDATION: PASS

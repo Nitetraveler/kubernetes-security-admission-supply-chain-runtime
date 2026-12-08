@@ -1,0 +1,5 @@
+NAME                                                           ENFORCEMENT-ACTION   TOTAL-VIOLATIONS
+k8sallowedrepos.constraints.gatekeeper.sh/allowed-repos-shop   deny                 0
+
+NAME                                                                      ENFORCEMENT-ACTION   TOTAL-VIOLATIONS
+k8srequiredlabels.constraints.gatekeeper.sh/deployments-must-have-owner   deny                 0

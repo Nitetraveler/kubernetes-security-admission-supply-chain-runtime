@@ -1,0 +1,7 @@
+Error from server: error when creating "STDIN": admission webhook "mutate.kyverno.svc-fail" denied the request: 
+
+resource Pod/shop/a2 was blocked due to the following policies 
+
+verify-shop-image-signatures:
+  verify-cosign-signature: 'failed to verify image kind-registry:5000/shop/web:unsigned:
+    .attestors[0].entries[0].keys: no signatures found'

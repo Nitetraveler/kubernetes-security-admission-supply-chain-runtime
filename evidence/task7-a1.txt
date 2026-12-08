@@ -1,0 +1,1 @@
+Error from server (Forbidden): error when creating "STDIN": pods "a1" is forbidden: violates PodSecurity "restricted:v1.30": privileged (container "c" must not set securityContext.privileged=true), allowPrivilegeEscalation != false (container "c" must set securityContext.allowPrivilegeEscalation=false)

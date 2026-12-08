@@ -1,0 +1,8 @@
+falco:
+  json_output: true
+  log_level: info
+  libs_logger:
+    enabled: false
+  http_output:
+    enabled: true
+    url: "http://falco-responder.falco.svc.cluster.local:8080/"

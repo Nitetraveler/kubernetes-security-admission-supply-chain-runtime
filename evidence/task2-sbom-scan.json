@@ -1,0 +1,16 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.69.3"
+  },
+  "ReportID": "01a256de-0099-7270-a998-5d84ae55876a",
+  "CreatedAt": "2026-12-08T18:15:19.449162536Z",
+  "ArtifactName": "sbom-web.spdx.json",
+  "ArtifactType": "spdx",
+  "Metadata": {
+    "OS": {
+      "Family": "none",
+      "Name": ""
+    }
+  }
+}

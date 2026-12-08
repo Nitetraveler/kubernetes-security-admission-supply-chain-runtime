@@ -1,0 +1,38 @@
+/bin/
+/env.sh
+/cosign.key
+*.key
+*.pem
+*.kubeconfig
+*.token
+*.tar
+*.tar.gz
+*.deb
+/evidence/private/
+/private/
+/.venv/
+__pycache__/
+
+# Local credentials and recovery material
+.env
+.env.*
+*.p12
+*.pfx
+*.kubeconfig
+*.key
+*.pem
+/private/
+/evidence/private/
+/.venv/
+
+# Raw runtime evidence retained locally
+*.log
+/evidence/rendered/
+/evidence/task6-*-alerts.jsonl
+/evidence/task6-custom-alerts-verified.jsonl
+/evidence/task7-a5-alerts.jsonl
+/evidence/task6-original-helm-values.yaml
+
+# Downloaded third-party charts and local binaries
+/charts-cache/
+/bin/

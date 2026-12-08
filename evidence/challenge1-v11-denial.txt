@@ -1,0 +1,7 @@
+Error from server: error when creating "STDIN": admission webhook "mutate.kyverno.svc-fail" denied the request: 
+
+resource Pod/shop/sbom-missing was blocked due to the following policies 
+
+verify-shop-image-signatures:
+  verify-cosign-signature: 'image attestations verification failed, verifiedCount:
+    0, requiredCount: 1, error: no matching attestations: '

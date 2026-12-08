@@ -1,0 +1,118 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: falco-responder
+  namespace: falco
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: falco-responder
+  namespace: shop
+rules:
+- apiGroups: [""]
+  resources: ["pods"]
+  verbs: ["get", "delete"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: falco-responder
+  namespace: shop
+subjects:
+- kind: ServiceAccount
+  name: falco-responder
+  namespace: falco
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: falco-responder
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: falco-responder
+  namespace: falco
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: falco-responder
+  template:
+    metadata:
+      labels:
+        app: falco-responder
+    spec:
+      serviceAccountName: falco-responder
+      nodeSelector:
+        kubernetes.io/hostname: lab-worker
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+      - name: responder
+        image: docker.io/library/python:3.12-alpine
+        imagePullPolicy: IfNotPresent
+        command: ["python", "-B", "-u", "/app/listener.py"]
+        env:
+        - name: NO_PROXY
+          value: "*"
+        ports:
+        - containerPort: 8080
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 8080
+        securityContext:
+          readOnlyRootFilesystem: true
+          allowPrivilegeEscalation: false
+          capabilities:
+            drop: ["ALL"]
+        resources:
+          requests:
+            cpu: 20m
+            memory: 32Mi
+          limits:
+            cpu: 200m
+            memory: 128Mi
+        volumeMounts:
+        - name: code
+          mountPath: /app
+          readOnly: true
+      volumes:
+      - name: code
+        configMap:
+          name: falco-responder-code
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: falco-responder
+  namespace: falco
+spec:
+  selector:
+    app: falco-responder
+  ports:
+  - port: 8080
+    targetPort: 8080
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: responder-allow-falco
+  namespace: falco
+spec:
+  podSelector:
+    matchLabels:
+      app: falco-responder
+  policyTypes: ["Ingress"]
+  ingress:
+  - from:
+    - podSelector:
+        matchLabels:
+          app.kubernetes.io/name: falco
+    ports:
+    - protocol: TCP
+      port: 8080

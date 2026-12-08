@@ -1,0 +1,23 @@
+PASS  Setup: 2 nodes Ready
+PASS  Setup: Calico running
+PASS  T1: apiserver --profiling=false
+PASS  T1: kube-bench FAIL count reduced
+PASS  T1: kubesec score >= 7
+PASS  T2: SBOM exists with packages
+PASS  T2: web:1.0 signature valid
+PASS  T2: SBOM attestation valid
+PASS  T2: unsigned image NOT verifiable
+PASS  T3: PSA restricted on shop
+PASS  T3: 4 NetworkPolicies in shop
+PASS  T3: client reaches web
+PASS  T4: Kyverno policies Ready
+PASS  T4: running web image pinned to digest
+PASS  T5: Gatekeeper templates present
+PASS  T5: public image denied
+PASS  T5: unlabelled deployment denied
+PASS  T6: Falco DaemonSet ready on 2 nodes
+PASS  T6: custom shell rule loaded
+PASS  T7: attack simulation no gaps
+PASS  T7: report generated without TODO
+----
+PASSED: 21  FAILED: 0

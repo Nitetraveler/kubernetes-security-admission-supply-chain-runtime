@@ -1,0 +1,17 @@
+LAST SEEN   TYPE      REASON              OBJECT                       MESSAGE
+5m14s       Normal    Scheduled           pod/client-c566f9cf-96h2g    Successfully assigned shop/client-c566f9cf-96h2g to lab-worker
+3m42s       Normal    Pulling             pod/client-c566f9cf-96h2g    Pulling image "kind-registry:5000/tools/curl:8.8.0"
+3m42s       Warning   Failed              pod/client-c566f9cf-96h2g    Failed to pull image "kind-registry:5000/tools/curl:8.8.0": failed to pull and unpack image "kind-registry:5000/tools/curl:8.8.0": failed to resolve reference "kind-registry:5000/tools/curl:8.8.0": failed to do request: Head "http://kind-registry:5000/v2/tools/curl/manifests/8.8.0": proxyconnect tcp: dial tcp 127.0.0.1:8097: connect: connection refused
+3m42s       Warning   Failed              pod/client-c566f9cf-96h2g    Error: ErrImagePull
+6s          Normal    BackOff             pod/client-c566f9cf-96h2g    Back-off pulling image "kind-registry:5000/tools/curl:8.8.0"
+3m57s       Warning   Failed              pod/client-c566f9cf-96h2g    Error: ImagePullBackOff
+5m14s       Normal    SuccessfulCreate    replicaset/client-c566f9cf   Created pod: client-c566f9cf-96h2g
+5m14s       Normal    ScalingReplicaSet   deployment/client            Scaled up replica set client-c566f9cf to 1
+5m14s       Normal    Scheduled           pod/web-5755d798d-c5pgn      Successfully assigned shop/web-5755d798d-c5pgn to lab-worker
+3m44s       Normal    Pulling             pod/web-5755d798d-c5pgn      Pulling image "kind-registry:5000/shop/web:1.0"
+3m44s       Warning   Failed              pod/web-5755d798d-c5pgn      Failed to pull image "kind-registry:5000/shop/web:1.0": failed to pull and unpack image "kind-registry:5000/shop/web:1.0": failed to resolve reference "kind-registry:5000/shop/web:1.0": failed to do request: Head "http://kind-registry:5000/v2/shop/web/manifests/1.0": proxyconnect tcp: dial tcp 127.0.0.1:8097: connect: connection refused
+3m44s       Warning   Failed              pod/web-5755d798d-c5pgn      Error: ErrImagePull
+9s          Normal    BackOff             pod/web-5755d798d-c5pgn      Back-off pulling image "kind-registry:5000/shop/web:1.0"
+3m57s       Warning   Failed              pod/web-5755d798d-c5pgn      Error: ImagePullBackOff
+5m14s       Normal    SuccessfulCreate    replicaset/web-5755d798d     Created pod: web-5755d798d-c5pgn
+5m14s       Normal    ScalingReplicaSet   deployment/web               Scaled up replica set web-5755d798d to 1

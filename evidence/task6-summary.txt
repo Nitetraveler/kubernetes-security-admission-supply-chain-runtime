@@ -1,0 +1,11 @@
+Author: Tariq Hussain
+Original Falco: 0.38.1
+Operational Falco: 0.45.2
+Operational chart: 9.2.1
+Driver: modern_ebpf
+DaemonSet readiness: 2/2
+Custom network detection: PASS
+Custom shell detection: PASS
+Built-in terminal detection: PASS
+Kubernetes metadata correlation: PASS
+TASK 6 TECHNICAL VALIDATION: PASS

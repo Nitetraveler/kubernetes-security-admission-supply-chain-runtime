@@ -1,0 +1,126 @@
+{
+  "apiVersion": "kyverno.io/v1",
+  "kind": "ClusterPolicy",
+  "metadata": {
+    "name": "verify-shop-image-signatures"
+  },
+  "spec": {
+    "admission": true,
+    "background": false,
+    "rules": [
+      {
+        "match": {
+          "any": [
+            {
+              "resources": {
+                "kinds": [
+                  "Pod"
+                ],
+                "namespaces": [
+                  "shop"
+                ]
+              }
+            }
+          ]
+        },
+        "name": "verify-cosign-signature",
+        "skipBackgroundRequests": true,
+        "verifyImages": [
+          {
+            "attestors": [
+              {
+                "entries": [
+                  {
+                    "keys": {
+                      "ctlog": {
+                        "ignoreSCT": true
+                      },
+                      "publicKeys": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAELtlGepwyChfRbqISQ8X8VaidsBVg\nylTevOCN3A9CzQSjKXyM8gv4kfi8aA2LHrg9/9hoqdoj5zmcGpOrMlm9ow==\n-----END PUBLIC KEY-----",
+                      "rekor": {
+                        "ignoreTlog": true
+                      },
+                      "signatureAlgorithm": "sha256"
+                    }
+                  }
+                ]
+              }
+            ],
+            "imageReferences": [
+              "kind-registry:5000/shop/*"
+            ],
+            "mutateDigest": true,
+            "required": true,
+            "useCache": true,
+            "verifyDigest": true,
+            "attestations": [
+              {
+                "predicateType": "https://spdx.dev/Document",
+                "attestors": [
+                  {
+                    "entries": [
+                      {
+                        "keys": {
+                          "ctlog": {
+                            "ignoreSCT": true
+                          },
+                          "publicKeys": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAELtlGepwyChfRbqISQ8X8VaidsBVg\nylTevOCN3A9CzQSjKXyM8gv4kfi8aA2LHrg9/9hoqdoj5zmcGpOrMlm9ow==\n-----END PUBLIC KEY-----",
+                          "rekor": {
+                            "ignoreTlog": true
+                          },
+                          "signatureAlgorithm": "sha256"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "all": [
+                      {
+                        "key": "{{ contains(join(' ', creationInfo.creators), 'syft') }}",
+                        "operator": "Equals",
+                        "value": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "attestors": [
+              {
+                "entries": [
+                  {
+                    "keys": {
+                      "ctlog": {
+                        "ignoreSCT": true
+                      },
+                      "publicKeys": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAELtlGepwyChfRbqISQ8X8VaidsBVg\nylTevOCN3A9CzQSjKXyM8gv4kfi8aA2LHrg9/9hoqdoj5zmcGpOrMlm9ow==\n-----END PUBLIC KEY-----",
+                      "rekor": {
+                        "ignoreTlog": true
+                      },
+                      "signatureAlgorithm": "sha256"
+                    }
+                  }
+                ]
+              }
+            ],
+            "imageReferences": [
+              "kind-registry:5000/*"
+            ],
+            "mutateDigest": true,
+            "required": true,
+            "useCache": true,
+            "verifyDigest": true,
+            "skipImageReferences": [
+              "kind-registry:5000/shop/*"
+            ]
+          }
+        ]
+      }
+    ],
+    "validationFailureAction": "Enforce",
+    "webhookTimeoutSeconds": 30
+  }
+}

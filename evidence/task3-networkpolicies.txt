@@ -1,0 +1,5 @@
+NAME                      POD-SELECTOR   AGE
+allow-client-egress-web   app=client     5s
+allow-client-to-web       app=web        5s
+allow-dns-egress          <none>         5s
+default-deny-all          <none>         5s

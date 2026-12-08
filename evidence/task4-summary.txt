@@ -1,0 +1,13 @@
+Author: Tariq Hussain
+Kyverno chart: 3.2.6
+Kyverno version: 1.12.5
+Registry HTTPS compatibility: PASS
+Hardening policy: ENFORCED
+Signature verification: ENFORCED
+Signed image: ADMITTED
+Unsigned image: DENIED
+Writable root filesystem: DENIED
+Automatic digest mutation: PASS
+Live workload digest pinning: PASS
+Application connectivity: PASS
+TASK 4 TECHNICAL VALIDATION: PASS

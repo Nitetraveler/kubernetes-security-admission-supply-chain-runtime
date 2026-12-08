@@ -1,0 +1,24 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  creationTimestamp: "2026-12-08T19:03:29Z"
+  generation: 1
+  labels:
+    app.kubernetes.io/managed-by: kyverno
+    generate.kyverno.io/policy-name: generate-app-default-deny
+    generate.kyverno.io/policy-namespace: ""
+    generate.kyverno.io/rule-name: generate-default-deny
+    generate.kyverno.io/trigger-group: ""
+    generate.kyverno.io/trigger-kind: Namespace
+    generate.kyverno.io/trigger-namespace: ""
+    generate.kyverno.io/trigger-uid: 7cbf9931-4035-4800-9a6b-d3b2e8f3e3e8
+    generate.kyverno.io/trigger-version: v1
+  name: default-deny-all
+  namespace: app-isolation-test
+  resourceVersion: "10226"
+  uid: 6761020f-b35e-454d-8ff5-e9a78881e13c
+spec:
+  podSelector: {}
+  policyTypes:
+  - Ingress
+  - Egress

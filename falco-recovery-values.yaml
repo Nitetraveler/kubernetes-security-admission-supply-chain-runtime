@@ -1,0 +1,9 @@
+falco:
+  log_level: debug
+  libs_logger:
+    enabled: true
+    severity: debug
+  engine:
+    modern_ebpf:
+      buf_size_preset: 2
+      cpus_for_each_buffer: 2

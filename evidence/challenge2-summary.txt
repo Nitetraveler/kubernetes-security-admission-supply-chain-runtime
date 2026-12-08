@@ -1,0 +1,8 @@
+Author: Tariq Hussain
+Namespace selector: tier=app
+Automatic default-deny generation: PASS
+Default ingress isolation: PASS
+Default egress isolation: PASS
+Automatic policy restoration: PASS
+Original shop policies preserved: 4
+CHALLENGE 2 TECHNICAL VALIDATION: PASS

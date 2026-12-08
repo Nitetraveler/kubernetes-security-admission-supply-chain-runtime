@@ -1,0 +1,29 @@
+NAMESPACE            NAME                                                       READY   STATUS             RESTARTS      AGE     IP                NODE                NOMINATED NODE   READINESS GATES
+default              kube-bench-9ww8k                                           0/1     Completed          0             43m     192.168.180.131   lab-control-plane   <none>           <none>
+falco                falco-5gdfh                                                1/1     Running            0             98s     192.168.120.163   lab-worker          <none>           <none>
+falco                falco-h2jgc                                                1/1     Running            0             89s     192.168.180.137   lab-control-plane   <none>           <none>
+falco                falco-responder-657789b7f5-lghbm                           1/1     Running            0             119s    192.168.120.162   lab-worker          <none>           <none>
+gatekeeper-system    gatekeeper-audit-7df7ddc89d-59mxs                          1/1     Running            0             24m     192.168.120.151   lab-worker          <none>           <none>
+gatekeeper-system    gatekeeper-controller-manager-54657846d8-zt2rq             1/1     Running            0             24m     192.168.120.152   lab-worker          <none>           <none>
+kube-system          calico-kube-controllers-564985c589-fr4r2                   1/1     Running            0             59m     192.168.120.131   lab-worker          <none>           <none>
+kube-system          calico-node-2wtjg                                          1/1     Running            0             59m     172.18.0.3        lab-control-plane   <none>           <none>
+kube-system          calico-node-rp68n                                          1/1     Running            0             59m     172.18.0.2        lab-worker          <none>           <none>
+kube-system          coredns-86bc7df87b-kkq5b                                   1/1     Running            0             27m     192.168.120.141   lab-worker          <none>           <none>
+kube-system          coredns-86bc7df87b-nsgtm                                   1/1     Running            0             27m     192.168.120.142   lab-worker          <none>           <none>
+kube-system          etcd-lab-control-plane                                     1/1     Running            0             61m     172.18.0.3        lab-control-plane   <none>           <none>
+kube-system          kube-apiserver-lab-control-plane                           1/1     Running            0             43m     172.18.0.3        lab-control-plane   <none>           <none>
+kube-system          kube-controller-manager-lab-control-plane                  1/1     Running            1 (44m ago)   61m     172.18.0.3        lab-control-plane   <none>           <none>
+kube-system          kube-proxy-tdcvc                                           1/1     Running            0             61m     172.18.0.2        lab-worker          <none>           <none>
+kube-system          kube-proxy-vpdqg                                           1/1     Running            0             61m     172.18.0.3        lab-control-plane   <none>           <none>
+kube-system          kube-scheduler-lab-control-plane                           1/1     Running            1 (44m ago)   61m     172.18.0.3        lab-control-plane   <none>           <none>
+kyverno              kyverno-admission-controller-788db5c4b5-zfk4j              1/1     Running            0             30m     192.168.120.138   lab-worker          <none>           <none>
+kyverno              kyverno-background-controller-5d56f9966f-rpzls             1/1     Running            0             30m     192.168.120.139   lab-worker          <none>           <none>
+kyverno              kyverno-cleanup-admission-reports-29945920-txzrk           0/1     ImagePullBackOff   0             27m     192.168.120.144   lab-worker          <none>           <none>
+kyverno              kyverno-cleanup-cluster-admission-reports-29945920-tj8jx   0/1     ImagePullBackOff   0             27m     192.168.120.147   lab-worker          <none>           <none>
+kyverno              kyverno-cleanup-cluster-ephemeral-reports-29945920-h9sds   0/1     ImagePullBackOff   0             27m     192.168.120.145   lab-worker          <none>           <none>
+kyverno              kyverno-cleanup-ephemeral-reports-29945920-xsjwd           0/1     ImagePullBackOff   0             27m     192.168.120.143   lab-worker          <none>           <none>
+kyverno              kyverno-cleanup-update-requests-29945920-bwdpv             0/1     ImagePullBackOff   0             27m     192.168.120.146   lab-worker          <none>           <none>
+kyverno              kyverno-reports-controller-784cbc98fd-j8qf5                1/1     Running            0             30m     192.168.120.140   lab-worker          <none>           <none>
+local-path-storage   local-path-provisioner-988d74bc-rjkmd                      1/1     Running            0             61m     192.168.120.132   lab-worker          <none>           <none>
+shop                 client-7cf6ccf887-qhsqk                                    1/1     Running            0             6m24s   192.168.120.159   lab-worker          <none>           <none>
+shop                 web-6b4bb6c987-vm22p                                       1/1     Running            0             74s     192.168.120.164   lab-worker          <none>           <none>

@@ -1,0 +1,65 @@
+{
+    "apiVersion": "constraints.gatekeeper.sh/v1beta1",
+    "kind": "K8sRequiredLabels",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"constraints.gatekeeper.sh/v1beta1\",\"kind\":\"K8sRequiredLabels\",\"metadata\":{\"annotations\":{},\"name\":\"deployments-must-have-owner\"},\"spec\":{\"enforcementAction\":\"deny\",\"match\":{\"kinds\":[{\"apiGroups\":[\"apps\"],\"kinds\":[\"Deployment\"]}],\"namespaces\":[\"shop\"]},\"parameters\":{\"labels\":[\"owner\",\"app.kubernetes.io/name\"]}}}\n"
+        },
+        "creationTimestamp": "2026-12-08T18:43:14Z",
+        "generation": 1,
+        "name": "deployments-must-have-owner",
+        "resourceVersion": "5824",
+        "uid": "c84339ee-a104-453f-a721-14140fcf2284"
+    },
+    "spec": {
+        "enforcementAction": "deny",
+        "match": {
+            "kinds": [
+                {
+                    "apiGroups": [
+                        "apps"
+                    ],
+                    "kinds": [
+                        "Deployment"
+                    ]
+                }
+            ],
+            "namespaces": [
+                "shop"
+            ]
+        },
+        "parameters": {
+            "labels": [
+                "owner",
+                "app.kubernetes.io/name"
+            ]
+        }
+    },
+    "status": {
+        "auditTimestamp": "2026-12-08T18:43:24Z",
+        "byPod": [
+            {
+                "constraintUID": "c84339ee-a104-453f-a721-14140fcf2284",
+                "enforced": true,
+                "id": "gatekeeper-audit-7df7ddc89d-59mxs",
+                "observedGeneration": 1,
+                "operations": [
+                    "audit",
+                    "mutation-status",
+                    "status"
+                ]
+            },
+            {
+                "constraintUID": "c84339ee-a104-453f-a721-14140fcf2284",
+                "enforced": true,
+                "id": "gatekeeper-controller-manager-54657846d8-zt2rq",
+                "observedGeneration": 1,
+                "operations": [
+                    "mutation-webhook",
+                    "webhook"
+                ]
+            }
+        ],
+        "totalViolations": 0
+    }
+}
